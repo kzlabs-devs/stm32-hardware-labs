@@ -1,0 +1,25 @@
+# STM32CubeIDE / Eclipse workspace & build artifacts
+Debug/
+Release/
+.metadata/
+.settings/
+*.launch
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# Generated STMicroelectronics HAL/CMSIS drivers (regenerate from *.ioc)
+Drivers/
+Middlewares/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
